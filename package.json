@@ -1,0 +1,18 @@
+{
+  "name": "tiktok-viewer-pro",
+  "version": "1.0.0",
+  "description": "مشاهدة فيديوهات تيك توك عبر الروابط (بدون API)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "keywords": ["tiktok", "viewer", "oembed"],
+  "author": "Anas Farouk",
+  "license": "MIT"
+}
